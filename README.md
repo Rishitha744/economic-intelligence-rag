@@ -10,7 +10,7 @@ The entire RAG pipeline runs natively inside Snowflake — including data proces
 
 A complete walkthrough of the project is available here:
 
-**[Watch the Project Demo](./Snowflake-Hackathon-Demo.mp4)**
+**[Watch the Project Demo](https://rishitha744.github.io/assets/video/snowflake-hackathon-demo.mp4)**
 
 > The demo shows the working Streamlit application, RAG pipeline, Cortex Search retrieval, generated answers, citations, and evaluation dashboard.
 
